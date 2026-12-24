@@ -47,7 +47,7 @@ Default size of log file rotation is 5mb, directory can contain maximum 10 log f
 | baseboard     |                 | Information about baseboard (requires root privileges)     |
 | bios          |                 | Information about BIOS  (requires root privileges)         |
 | imginspect    |                 | Container images (requires access to the runtime socket)   |
-| livepatch     |                 | Kernel vulnerabilities fixed by Ubuntu Livepatch           |
+| livepatch     |                 | Kernel CVEs fixed by Ubuntu Livepatch (root recommended)   |
 
 ### imginspect
 
@@ -58,6 +58,12 @@ agent user to the group owning each socket (for example `docker`; note that the 
 that host). Sockets owned by group `root` (containerd and rootful
 podman by default) cannot be granted this way: the role prints a warning, and you need either
 `exploitdog_agent_root_privileges: true` or a socket group configured on the host.
+
+### livepatch
+
+The collector runs `canonical-livepatch status`, which requires root. Without root the agent reads the same status
+through the local socket of the Livepatch service, so `exploitdog_agent_root_privileges: true` is recommended but not
+required.
 
 ## Example
 
