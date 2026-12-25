@@ -9,7 +9,7 @@ below.
 |----------------------------------------|--------------------------|----------------------------------------------------------------------------------------------------------------|
 | `exploitdog_agent_url`                 | "https://exploitdog.com" | Url Address                                                                                                    |
 | `exploitdog_agent_token`               | ""                       | Agent token                                                                                                    |
-| `exploitdog_agent_version`             | "1.7.0"                  | Agent version to download from the update center                                                               |
+| `exploitdog_agent_version`             | "1.8.0"                  | Agent version to download from the update center                                                               |
 | `exploitdog_agent_build`               | ""                       | Optional: select a build by its build number instead of `exploitdog_agent_version`                             |
 | `exploitdog_sa_client_id`              | ""                       | Required: service account client id used to obtain the download token                                          |
 | `exploitdog_sa_client_secret`          | ""                       | Required: service account client secret used to obtain the download token                                      |
@@ -47,6 +47,7 @@ Default size of log file rotation is 5mb, directory can contain maximum 10 log f
 | baseboard     |                 | Information about baseboard (requires root privileges)     |
 | bios          |                 | Information about BIOS  (requires root privileges)         |
 | imginspect    |                 | Container images (requires access to the runtime socket)   |
+| livepatch     |                 | Kernel vulnerabilities fixed by Ubuntu Livepatch           |
 
 ### imginspect
 

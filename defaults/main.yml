@@ -19,7 +19,7 @@ _deb_architecture: {
 exploitdog_agent_disabled_collectors: []
 exploitdog_agent_enabled_collectors: []
 exploitdog_agent_url: "https://exploitdog.com"
-exploitdog_agent_version: "1.7.0"
+exploitdog_agent_version: "1.8.0"
 exploitdog_agent_proxy: ~
 exploitdog_agent_token: ~
 exploitdog_agent_duration: "8h"
